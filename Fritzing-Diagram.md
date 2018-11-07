@@ -1,0 +1,1 @@
+I'll paste here the fritzing diagram of the system:
